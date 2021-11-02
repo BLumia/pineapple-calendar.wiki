@@ -7,6 +7,7 @@ This page tracks the state of the force to make it into KDE. If you are familiar
 - [BUG-429892 in KDE framework-plasma Bugzilla](https://bugs.kde.org/show_bug.cgi?id=429892)
 - [Thread in plasma-devel: Alternate calendar in plasma - feature request discussion](https://mail.kde.org/pipermail/plasma-devel/2020-December/118960.html)
 - [Some thought about the correct way to implement the feature](https://docs.google.com/document/d/1iwEwwK9w34ZKOegb8xcecO4u2Pjgv2e7ifXMFKox62Q/edit?usp=sharing)
+- [Making calendar decorations reusable between calendar implementations (by kossebau)](https://mail.kde.org/pipermail/kde-pim/2021-November/048137.html)
 
 ### Get the _Chinese calendar system_ support directly from Qt core
 
