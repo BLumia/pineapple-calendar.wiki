@@ -1,4 +1,4 @@
-Made a working plasma plasmoid/applet to display Chinese calendar dates is not hard, but since the Chinese calendar system is widely used in mainland China, it could be good to make the feature into KDE.
+Making a working plasma plasmoid/applet to display Chinese calendar dates is not hard, but since the Chinese calendar system is widely used in mainland China, it could be good to make the feature into KDE.
 
 This page tracks the state of the force to make it into KDE. If you are familiar with Qt and different calendar systems, you can help too!
 
@@ -8,6 +8,7 @@ This page tracks the state of the force to make it into KDE. If you are familiar
 - [Thread in plasma-devel: Alternate calendar in plasma - feature request discussion](https://mail.kde.org/pipermail/plasma-devel/2020-December/118960.html)
 - [Some thought about the correct way to implement the feature](https://docs.google.com/document/d/1iwEwwK9w34ZKOegb8xcecO4u2Pjgv2e7ifXMFKox62Q/edit?usp=sharing)
 - [Making calendar decorations reusable between calendar implementations (by kossebau)](https://mail.kde.org/pipermail/kde-pim/2021-November/048137.html)
+- [Support sublabel in the calendar events plugin system](https://invent.kde.org/frameworks/kdeclarative/-/issues/1) by [@easyteacher](https://github.com/easyteacher) ([related discussion](https://github.com/BLumia/pineapple-calendar/discussions/7))
 
 ### Get the _Chinese calendar system_ support directly from Qt core
 
