@@ -4,11 +4,13 @@ This page tracks the state of the force to make it into KDE. If you are familiar
 
 ### Get _alternate calendar system_ support into KDE
 
-- [BUG-429892 in KDE framework-plasma Bugzilla](https://bugs.kde.org/show_bug.cgi?id=429892)
-- [Thread in plasma-devel: Alternate calendar in plasma - feature request discussion](https://mail.kde.org/pipermail/plasma-devel/2020-December/118960.html)
-- [Some thought about the correct way to implement the feature](https://docs.google.com/document/d/1iwEwwK9w34ZKOegb8xcecO4u2Pjgv2e7ifXMFKox62Q/edit?usp=sharing)
-- [Making calendar decorations reusable between calendar implementations (by kossebau)](https://mail.kde.org/pipermail/kde-pim/2021-November/048137.html)
-- [Support sublabel in the calendar events plugin system](https://invent.kde.org/frameworks/kdeclarative/-/issues/1) by [@easyteacher](https://github.com/easyteacher) ([related discussion](https://github.com/BLumia/pineapple-calendar/discussions/7))
+Thanks to @easyteacher, the calendar used in KDE will directly support alternate calendar system in Plasma 5.26!
+
+- [x] [BUG-429892 in KDE framework-plasma Bugzilla](https://bugs.kde.org/show_bug.cgi?id=429892)
+- [x] [Thread in plasma-devel: Alternate calendar in plasma - feature request discussion](https://mail.kde.org/pipermail/plasma-devel/2020-December/118960.html)
+- [x] [Some thought about the correct way to implement the feature](https://docs.google.com/document/d/1iwEwwK9w34ZKOegb8xcecO4u2Pjgv2e7ifXMFKox62Q/edit?usp=sharing)
+- [x] [Making calendar decorations reusable between calendar implementations (by kossebau)](https://mail.kde.org/pipermail/kde-pim/2021-November/048137.html)
+- [x] [Support sublabel in the calendar events plugin system](https://invent.kde.org/frameworks/kdeclarative/-/issues/1) by [@easyteacher](https://github.com/easyteacher) ([related discussion](https://github.com/BLumia/pineapple-calendar/discussions/7))
 
 ### Get the _Chinese calendar system_ support directly from Qt core
 
